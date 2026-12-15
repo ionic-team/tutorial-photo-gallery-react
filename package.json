@@ -22,13 +22,13 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@capacitor/android": "8.6.0",
+    "@capacitor/android": "8.7.1",
     "@capacitor/app": "8.1.2",
-    "@capacitor/camera": "8.2.6",
-    "@capacitor/core": "8.6.0",
-    "@capacitor/filesystem": "8.1.5",
+    "@capacitor/camera": "8.2.8",
+    "@capacitor/core": "8.7.1",
+    "@capacitor/filesystem": "8.1.6",
     "@capacitor/haptics": "8.0.2",
-    "@capacitor/ios": "8.6.0",
+    "@capacitor/ios": "8.7.1",
     "@capacitor/keyboard": "8.0.6",
     "@capacitor/preferences": "8.0.1",
     "@capacitor/splash-screen": "8.0.2",
@@ -43,7 +43,7 @@
     "react-router-dom": "^6.30.4"
   },
   "devDependencies": {
-    "@capacitor/cli": "8.6.0",
+    "@capacitor/cli": "8.7.1",
     "@ionic/eslint-config": "^0.5.0",
     "@ionic/prettier-config": "^4.0.0",
     "@playwright/test": "^1.64.1",
