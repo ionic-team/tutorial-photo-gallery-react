@@ -151,6 +151,17 @@ describe('addNewToGallery', () => {
     expect(Preferences.set).not.toHaveBeenCalled();
   });
 
+  it('leaves the gallery unchanged when the camera is closed without a photo', async () => {
+    const { result } = await renderGallery(null);
+    vi.mocked(Camera.takePhoto).mockRejectedValue(new Error('User cancelled photos app'));
+
+    await expect(act(() => result.current.addNewToGallery())).resolves.toBeUndefined();
+
+    expect(Filesystem.writeFile).not.toHaveBeenCalled();
+    expect(result.current.photos).toEqual([]);
+    expect(Preferences.set).not.toHaveBeenCalled();
+  });
+
   it('reads a native photo from its file URI and converts the saved URI', async () => {
     setHybrid(true);
     const { result } = await renderGallery(null);
